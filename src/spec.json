@@ -1,0 +1,260 @@
+{
+  "title": "Prenotazioni delle sale comunali",
+  "description": "Calendario settimanale per consultare le disponibilità e gestire le prenotazioni delle sale riunioni.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "calendario-settimanale",
+      "title": "Calendario settimanale",
+      "description": "Appuntamenti e disponibilità delle sale nella settimana corrente.",
+      "metrics": [
+        {
+          "label": "Prenotazioni confermate",
+          "value": "18"
+        },
+        {
+          "label": "Sale disponibili",
+          "value": "4"
+        },
+        {
+          "label": "In attesa di conferma",
+          "value": "3"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Ora",
+        "Sala",
+        "Richiedente",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "12/05/2025",
+          "09:00",
+          "Sala Lumo",
+          "Ufficio Nubi",
+          "Confermata"
+        ],
+        [
+          "12/05/2025",
+          "11:00",
+          "Sala Vela",
+          "Ufficio Brina",
+          "Confermata"
+        ],
+        [
+          "13/05/2025",
+          "10:00",
+          "Sala Lumo",
+          "Ufficio Riva",
+          "In attesa"
+        ],
+        [
+          "13/05/2025",
+          "14:00",
+          "Sala Quarzo",
+          "Ufficio Nubi",
+          "Confermata"
+        ],
+        [
+          "14/05/2025",
+          "09:30",
+          "Sala Vela",
+          "Ufficio Cobalto",
+          "Confermata"
+        ],
+        [
+          "14/05/2025",
+          "15:00",
+          "Sala Brina",
+          "Ufficio Lumo",
+          "In attesa"
+        ],
+        [
+          "15/05/2025",
+          "10:00",
+          "Sala Quarzo",
+          "Ufficio Riva",
+          "Confermata"
+        ],
+        [
+          "16/05/2025",
+          "11:30",
+          "Sala Brina",
+          "Ufficio Cobalto",
+          "Confermata"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Ora",
+        "Sala",
+        "Richiedente",
+        "Stato"
+      ]
+    },
+    {
+      "id": "sale-riunioni",
+      "title": "Sale riunioni",
+      "description": "Elenco degli spazi prenotabili e delle loro dotazioni principali.",
+      "metrics": [
+        {
+          "label": "Sale attive",
+          "value": "4"
+        },
+        {
+          "label": "Capienza complessiva",
+          "value": "74 posti"
+        },
+        {
+          "label": "Sale con videoconferenza",
+          "value": "3"
+        }
+      ],
+      "columns": [
+        "Sala",
+        "Capienza",
+        "Dotazioni",
+        "Disponibilità",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "Sala Lumo",
+          "18",
+          "Schermo, videoconferenza",
+          "Lun–Ven",
+          "Attiva"
+        ],
+        [
+          "Sala Vela",
+          "24",
+          "Schermo, lavagna",
+          "Lun–Ven",
+          "Attiva"
+        ],
+        [
+          "Sala Quarzo",
+          "16",
+          "Videoconferenza, lavagna",
+          "Lun–Gio",
+          "Attiva"
+        ],
+        [
+          "Sala Brina",
+          "16",
+          "Schermo, videoconferenza",
+          "Lun–Ven",
+          "Attiva"
+        ],
+        [
+          "Sala Nubi",
+          "12",
+          "Tavolo modulare",
+          "Su richiesta",
+          "Manutenzione"
+        ],
+        [
+          "Sala Riva",
+          "20",
+          "Schermo, lavagna",
+          "Mar–Ven",
+          "Attiva"
+        ]
+      ],
+      "form": [
+        "Sala",
+        "Capienza",
+        "Dotazioni",
+        "Disponibilità",
+        "Stato"
+      ]
+    },
+    {
+      "id": "richieste-prenotazione",
+      "title": "Richieste di prenotazione",
+      "description": "Richieste recenti da confermare o completare prima dell'assegnazione della sala.",
+      "metrics": [
+        {
+          "label": "Da valutare",
+          "value": "3"
+        },
+        {
+          "label": "Confermate oggi",
+          "value": "5"
+        },
+        {
+          "label": "Richieste per la settimana",
+          "value": "21"
+        }
+      ],
+      "columns": [
+        "Data",
+        "Ora",
+        "Sala",
+        "Richiedente",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "12/05/2025",
+          "15:00",
+          "Sala Brina",
+          "Ufficio Lumo",
+          "Da valutare"
+        ],
+        [
+          "13/05/2025",
+          "10:00",
+          "Sala Lumo",
+          "Ufficio Riva",
+          "In attesa"
+        ],
+        [
+          "14/05/2025",
+          "15:00",
+          "Sala Brina",
+          "Ufficio Lumo",
+          "In attesa"
+        ],
+        [
+          "15/05/2025",
+          "09:00",
+          "Sala Vela",
+          "Ufficio Nubi",
+          "Da valutare"
+        ],
+        [
+          "15/05/2025",
+          "14:30",
+          "Sala Quarzo",
+          "Ufficio Cobalto",
+          "Confermata"
+        ],
+        [
+          "16/05/2025",
+          "11:30",
+          "Sala Brina",
+          "Ufficio Cobalto",
+          "Confermata"
+        ],
+        [
+          "16/05/2025",
+          "14:00",
+          "Sala Lumo",
+          "Ufficio Riva",
+          "Da valutare"
+        ]
+      ],
+      "form": [
+        "Data",
+        "Ora",
+        "Sala",
+        "Richiedente",
+        "Stato"
+      ]
+    }
+  ],
+  "layout": "agenda"
+}
